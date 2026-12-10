@@ -1,0 +1,29 @@
+body {
+    background-color: black;
+    color: white;
+}
+.simple-note {
+    border: 2px solid white;
+}
+.pagination{
+    text-align: center;
+}
+.pagination{
+    color: black;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: inline-block;
+}
+.pagination a.active{
+    background-color: hsl(120, 100%, 70%);
+    font-weight: bold;
+}
+.pagination a:hover:not(.active){
+    background-color: hsl(0, 0%, 77%);
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    border: 10px solid black;
+    align-items: center;
+}
